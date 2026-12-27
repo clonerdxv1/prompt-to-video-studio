@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start server functions for Anabot calls; read the provider key only inside server execution to keep it out of browser bundles.
+- Keep creation history in shared in-memory React state for the current session, with explicit session-only labels, rather than device storage.
+- Use semantic charcoal/cyan design tokens for studio surfaces and controls to maintain consistent brand contrast.
